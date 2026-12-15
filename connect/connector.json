@@ -1,0 +1,23 @@
+{
+  "name": "submissions-connector",
+  "config": {
+    "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+    "tasks.max": "1",
+
+    "database.hostname": "db",
+    "database.port": "5432",
+    "database.user": "app",
+    "database.password": "app",
+    "database.dbname": "submissions",
+
+    "plugin.name": "pgoutput",
+    "slot.name": "submissions_slot",
+    "publication.name": "submissions_pub",
+    "publication.autocreate.mode": "filtered",
+
+    "topic.prefix": "app",
+    "table.include.list": "public.submissions",
+    "snapshot.mode": "initial",
+    "tombstones.on.delete": "false"
+  }
+}

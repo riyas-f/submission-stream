@@ -1,0 +1,12 @@
+# These files run or are read inside Linux containers, where CRLF line endings
+# break them. Force LF even when the repository is checked out on Windows.
+*.sh       text eol=lf
+*.sql      text eol=lf
+*.yml      text eol=lf
+*.yaml     text eol=lf
+*.json     text eol=lf
+*.go       text eol=lf
+Makefile   text eol=lf
+Dockerfile text eol=lf
+
+*.png binary

@@ -1,0 +1,12 @@
+# build output
+bin/
+*.exe
+
+# local settings and secrets
+.env
+
+# editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
